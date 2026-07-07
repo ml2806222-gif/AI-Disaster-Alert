@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Disaster Alert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <h2>Report Disaster Alert</h2>
+
+    <form id="alertForm">
+
+        <input type="text" id="disaster_type"
+        placeholder="Disaster Type (Flood, Cyclone, Fire)" required>
+
+        <input type="text" id="location"
+        placeholder="Location" required>
+
+        <select id="severity" required>
+            <option value="">Select Severity</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+
+        <button type="submit">Submit Alert</button>
+
+    </form>
+
+</div>
+
+<script>
+
+document.getElementById("alertForm").addEventListener("submit", async (e) => {
+
+    e.preventDefault();
+
+    const alertData = {
+        disaster_type: document.getElementById("disaster_type").value,
+        location: document.getElementById("location").value,
+        severity: document.getElementById("severity").value
+    };
+
+    const response = await fetch("http://localhost:5000/report-alert", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(alertData)
+    });
+
+    const result = await response.text();
+
+    alert(result);
+
+});
+
+</script>
+
+</body>
+</html>

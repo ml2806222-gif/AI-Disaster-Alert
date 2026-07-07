@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disaster Reports</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            margin:0;
+            padding:20px;
+            text-align:center;
+        }
+
+        h1{
+            color:#d9534f;
+        }
+
+        .report-card{
+            background:white;
+            width:80%;
+            margin:20px auto;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.2);
+            text-align:left;
+        }
+
+        .high{
+            color:red;
+            font-weight:bold;
+        }
+
+        .medium{
+            color:orange;
+            font-weight:bold;
+        }
+
+        .low{
+            color:green;
+            font-weight:bold;
+        }
+
+        a{
+            text-decoration:none;
+            color:white;
+            background:#007bff;
+            padding:10px 20px;
+            border-radius:5px;
+        }
+    </style>
+
+</head>
+<body>
+
+<h1>📋 Disaster Reports</h1>
+
+<div class="report-card">
+    <h3>🌊 Flood Alert</h3>
+    <p><strong>Location:</strong> Chennai</p>
+    <p><strong>Risk Level:</strong>
+       <span class="high">High</span>
+    </p>
+</div>
+
+<div class="report-card">
+    <h3>🌪 Cyclone Alert</h3>
+    <p><strong>Location:</strong> Nagapattinam</p>
+    <p><strong>Risk Level:</strong>
+       <span class="medium">Medium</span>
+    </p>
+</div>
+
+<div class="report-card">
+    <h3>🔥 Fire Alert</h3>
+    <p><strong>Location:</strong> Coimbatore</p>
+    <p><strong>Risk Level:</strong>
+       <span class="low">Low</span>
+    </p>
+</div>
+
+<br>
+
+<a href="index.html">⬅ Back to Home</a>
+
+<table id="historyTable">
+    <tr>
+        <th>Temp</th>
+        <th>Humidity</th>
+        <th>Risk</th>
+    </tr>
+</table>
+
+</body>
+</html>

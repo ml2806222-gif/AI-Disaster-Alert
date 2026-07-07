@@ -1,0 +1,204 @@
+form-container{
+    width:350px;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.form-container input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.form-container button{
+    width:100%;
+    padding:12px;
+}
+
+nav{
+    background:#111;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    padding:60px 20px;
+    background:linear-gradient(to right,#0077cc,#00b4d8);
+    color:white;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+header{
+    background:#0077cc;
+    color:white;
+    padding:20px;
+}
+
+.alert-banner{
+    background:red;
+    color:white;
+    padding:15px;
+    font-weight:bold;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0.6;
+    }
+}
+
+.dashboard{
+    padding:30px;
+}
+
+.weather{
+    padding:30px;
+}
+
+.card{
+    background:white;
+    margin:15px auto;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Disaster Risk Map */
+
+.risk-map{
+    padding:40px;
+    background:#ffffff;
+}
+
+.risk-map h2{
+    margin-bottom:20px;
+}
+
+#map{
+    height:500px;
+    width:90%;
+    margin:auto;
+    border-radius:15px;
+    border:3px solid #0077cc;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.analytics{
+    padding:40px;
+    background:#f8f9fa;
+}
+
+.reports-section{
+    padding:40px;
+}
+
+.reports-table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+.reports-table th,
+.reports-table td{
+    border:1px solid #ddd;
+    padding:12px;
+}
+
+.reports-table th{
+    background:#0077cc;
+    color:white;
+}
+
+.high{
+    color:red;
+    font-weight:bold;
+}
+
+.medium{
+    color:orange;
+    font-weight:bold;
+}
+
+.low{
+    color:green;
+    font-weight:bold;
+}
+
+.chart-container{
+    width:80%;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+}
+
+.admin-dashboard{
+    padding:40px;
+}
+
+.stats-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.stat-card{
+    background:white;
+    width:220px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.stat-card h1{
+    color:#0077cc;
+    font-size:40px;
+}
+
+.stat-card p{
+    margin-top:10px;
+    font-size:18px;
+    color:#555;
+}

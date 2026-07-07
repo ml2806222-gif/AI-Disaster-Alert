@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Disaster Prediction & Alert Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+    <section class="alert-banner">
+    🚨 Flood Warning Issued for Chennai
+    </section>
+
+    <nav>
+    <div class="logo">AI Disaster Alert</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="alerts.html">Alerts</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="signup.html">Signup</a></li>
+    </ul>
+    </nav>
+
+    <header>
+        <h1>AI Disaster Prediction & Alert Platform</h1>
+        <p>Predicting disasters and keeping people safe.</p>
+    </header>
+
+    <section class="hero">
+    <h2>Stay Safe with AI Disaster Predictions</h2>
+    <p>Get real-time alerts for floods, cyclones, earthquakes and heatwaves.</p>
+    </section>
+
+    <section class="weather">
+    <h2>Live Weather</h2>
+
+    <div class="card">
+        <h3>Chennai</h3>
+        <p id="temp">Loading...</p>
+        <p id="humidity">Loading...</p>
+    </div>
+    </section>
+
+    <section class="prediction">
+    <h2>AI Disaster Prediction</h2>
+
+    <button onclick="predictRisk()">
+        Predict Risk
+    </button>
+
+    <h3 id="predictionResult"></h3>
+    </section>
+
+    <section class="dashboard">
+        <h2>Current Risk Status</h2>
+
+        <div class="card">
+            <h3>Flood Risk</h3>
+            <p>Low</p>
+        </div>
+
+        <div class="card">
+            <h3>Cyclone Risk</h3>
+            <p>Medium</p>
+        </div>
+
+        <div class="card">
+            <h3>Heatwave Risk</h3>
+            <p>High</p>
+        </div>
+    </section>
+
+    <section class="risk-map">
+        <h2>🌍 Disaster Risk Map</h2>
+        <div id="map"></div>
+    </section>
+
+    <section class="analytics">
+    <h2>📊 Disaster Analytics Dashboard</h2>
+
+    <div class="chart-container">
+        <canvas id="riskChart"></canvas>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="weatherChart"></canvas>
+    </div>
+    </section>
+
+    <section class="reports-section">
+    <h2>📋 Recent Disaster Reports</h2>
+
+    <table class="reports-table">
+        <tr>
+            <th>Date</th>
+            <th>Location</th>
+            <th>Disaster</th>
+            <th>Risk</th>
+        </tr>
+
+        <tr>
+            <td>12-06-2026</td>
+            <td>Chennai</td>
+            <td>Flood</td>
+            <td class="high">High</td>
+        </tr>
+
+        <tr>
+            <td>11-06-2026</td>
+            <td>Madurai</td>
+            <td>Heatwave</td>
+            <td class="medium">Medium</td>
+        </tr>
+
+        <tr>
+            <td>10-06-2026</td>
+            <td>Coimbatore</td>
+            <td>Cyclone</td>
+            <td class="low">Low</td>
+        </tr>
+    </table>
+    </section>
+
+    <button onclick="downloadReport()">
+        📄 Download Report
+    </button>
+
+    <section class="admin-dashboard">
+    <h2>📊 Admin Dashboard</h2>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Alerts</h3>
+            <h1 id="totalAlerts">0</h1>
+        </div>
+
+        <div class="stat-card">
+            <h3>High Risk Alerts</h3>
+            <h1 id="highRisk">0</h1>
+        </div>
+
+        <div class="stat-card">
+            <h3>Emails Sent</h3>
+            <h1 id="emailsSent">0</h1>
+        </div>
+
+        <div class="stat-card">
+            <h3>Reports Generated</h3>
+            <h1 id="reportsGenerated">0</h1>
+        </div>
+
+    </div>
+
+    </section>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
